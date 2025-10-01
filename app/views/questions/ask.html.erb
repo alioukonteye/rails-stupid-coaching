@@ -1,4 +1,9 @@
-<form action="/answer" data-turbo="get">
-  <input type="text" name="question">
-  <input type="submit" value="Ask!">
-</form>
+<div class="container">
+  <form action="/answer" data-turbo="get">
+    <div class="mb-3">
+      <label for="Your Question" class="form-label">Ask your question</label>
+      <input type="text" name="question" class="form-control">
+    </div>
+    <button type="submit" class="btn btn-primary">Ask</button>
+  </form>
+</div>
